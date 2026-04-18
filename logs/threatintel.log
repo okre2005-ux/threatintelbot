@@ -1,0 +1,818 @@
+2026-03-28 19:25:42,023 - __main__ - ERROR - Error importing modules: unexpected character after line continuation character (settings.py, line 10)
+2026-03-28 19:27:05,519 - __main__ - ERROR - Error importing modules: unexpected character after line continuation character (example_collector.py, line 8)
+2026-03-28 19:28:02,581 - __main__ - INFO - All modules imported successfully
+2026-03-28 19:28:02,875 - database.db_manager - INFO - Database initialized at sqlite:///threat_intel.db
+2026-03-28 19:28:02,876 - __main__ - INFO - Example collector initialized
+2026-03-28 19:28:02,876 - __main__ - INFO - ThreatIntelBot initialized successfully
+2026-03-28 19:28:02,877 - __main__ - INFO - Database: sqlite:///threat_intel.db
+2026-03-28 19:28:02,877 - __main__ - INFO - ==================================================
+2026-03-28 19:28:02,877 - __main__ - INFO - Starting collection cycle
+2026-03-28 19:28:02,878 - __main__ - INFO - Starting collection from ExampleCollector
+2026-03-28 19:28:02,878 - collectors.example_collector - INFO - Collecting from ExampleCollector
+2026-03-28 19:28:02,878 - __main__ - INFO - Collected 2 indicators
+2026-03-28 19:28:02,907 - database.db_manager - INFO - Added new indicator: 185.130.5.253 (ip)
+2026-03-28 19:28:02,916 - database.db_manager - INFO - Added new indicator: malicious-site.com (domain)
+2026-03-28 19:28:02,917 - __main__ - INFO - Added 2 new indicators to database
+2026-03-28 19:28:02,934 - __main__ - INFO - Database statistics: {'total_indicators': 2, 'active_indicators': 2, 'by_severity': {'low': 0, 'medium': 0, 'high': 1, 'critical': 1}}
+2026-03-28 19:28:02,935 - __main__ - INFO - Collection cycle completed
+2026-03-28 19:28:02,935 - __main__ - INFO - ==================================================
+2026-03-28 19:30:00,837 - __main__ - INFO - All modules imported successfully
+2026-03-28 19:30:00,874 - database.db_manager - INFO - Database initialized at sqlite:///threat_intel.db
+2026-03-28 19:30:00,879 - __main__ - INFO - Example collector initialized
+2026-03-28 19:30:00,879 - __main__ - WARNING - VirusTotal API key not configured. Skipping VirusTotal collector.
+2026-03-28 19:30:00,879 - __main__ - WARNING - AbuseIPDB API key not configured. Skipping AbuseIPDB collector.
+2026-03-28 19:30:00,880 - __main__ - INFO - ThreatIntelBot initialized successfully
+2026-03-28 19:30:00,880 - __main__ - INFO - Database: sqlite:///threat_intel.db
+2026-03-28 19:30:00,881 - __main__ - INFO - ==================================================
+2026-03-28 19:30:00,881 - __main__ - INFO - Starting collection cycle
+2026-03-28 19:30:00,881 - __main__ - INFO - Starting collection from ExampleCollector
+2026-03-28 19:30:00,886 - collectors.example_collector - INFO - Collecting from ExampleCollector
+2026-03-28 19:30:00,888 - __main__ - INFO - Collected 2 indicators
+2026-03-28 19:30:00,943 - __main__ - INFO - Added 2 new indicators to database
+2026-03-28 19:30:00,958 - __main__ - INFO - Database statistics: {'total_indicators': 2, 'active_indicators': 2, 'by_severity': {'low': 0, 'medium': 0, 'high': 1, 'critical': 1}}
+2026-03-28 19:30:00,959 - __main__ - INFO - Collection cycle completed
+2026-03-28 19:30:00,959 - __main__ - INFO - ==================================================
+2026-03-28 19:43:18,424 - __main__ - INFO - All modules imported successfully
+2026-03-28 19:43:18,474 - database.db_manager - INFO - Database initialized at sqlite:///threat_intel.db
+2026-03-28 19:43:18,478 - __main__ - INFO - Example collector initialized
+2026-03-28 19:43:18,479 - __main__ - INFO - VirusTotal collector initialized
+2026-03-28 19:43:18,479 - __main__ - WARNING - AbuseIPDB API key not configured. Skipping AbuseIPDB collector.
+2026-03-28 19:43:18,479 - __main__ - INFO - ThreatIntelBot initialized successfully
+2026-03-28 19:43:18,480 - __main__ - INFO - Database: sqlite:///threat_intel.db
+2026-03-28 19:43:18,480 - __main__ - INFO - ==================================================
+2026-03-28 19:43:18,480 - __main__ - INFO - Starting collection cycle
+2026-03-28 19:43:18,480 - __main__ - INFO - Starting collection from ExampleCollector
+2026-03-28 19:43:18,484 - collectors.example_collector - INFO - Collecting from ExampleCollector
+2026-03-28 19:43:18,484 - __main__ - INFO - Collected 2 indicators
+2026-03-28 19:43:18,538 - __main__ - INFO - Starting collection from VirusTotalCollector
+2026-03-28 19:43:20,131 - collectors.base_collector - ERROR - Request failed: 405 Client Error: Method Not Allowed for url: https://www.virustotal.com/api/v3/files
+2026-03-28 19:43:20,131 - collectors.virus_total - ERROR - Error collecting from VirusTotal: 405 Client Error: Method Not Allowed for url: https://www.virustotal.com/api/v3/files
+2026-03-28 19:43:35,119 - collectors.base_collector - ERROR - Request failed: 404 Client Error: Not Found for url: https://www.virustotal.com/api/v3/ip_addresses
+2026-03-28 19:43:35,119 - collectors.virus_total - ERROR - Error collecting IPs from VirusTotal: 404 Client Error: Not Found for url: https://www.virustotal.com/api/v3/ip_addresses
+2026-03-28 19:43:35,122 - collectors.virus_total - INFO - Collected 0 indicators from VirusTotal
+2026-03-28 19:43:35,123 - __main__ - INFO - No indicators found
+2026-03-28 19:43:35,158 - __main__ - INFO - Added 2 new indicators to database
+2026-03-28 19:43:35,178 - __main__ - INFO - Database statistics: {'total_indicators': 2, 'active_indicators': 2, 'by_severity': {'low': 0, 'medium': 0, 'high': 1, 'critical': 1}}
+2026-03-28 19:43:35,178 - __main__ - INFO - Collection cycle completed
+2026-03-28 19:43:35,179 - __main__ - INFO - ==================================================
+2026-03-28 19:45:55,897 - __main__ - INFO - All modules imported successfully
+2026-03-28 19:45:55,937 - database.db_manager - INFO - Database initialized at sqlite:///threat_intel.db
+2026-03-28 19:45:55,944 - __main__ - INFO - Example collector initialized
+2026-03-28 19:45:55,944 - __main__ - INFO - VirusTotal collector initialized with your API key
+2026-03-28 19:45:55,944 - __main__ - INFO - Public threat feed collector initialized
+2026-03-28 19:45:55,945 - __main__ - INFO - ThreatIntelBot initialized successfully
+2026-03-28 19:45:55,945 - __main__ - INFO - Database: sqlite:///threat_intel.db
+2026-03-28 19:45:55,946 - __main__ - INFO - ==================================================
+2026-03-28 19:45:55,946 - __main__ - INFO - Starting collection cycle
+2026-03-28 19:45:55,946 - __main__ - INFO - Starting collection from ExampleCollector
+2026-03-28 19:45:55,946 - collectors.example_collector - INFO - Collecting from ExampleCollector
+2026-03-28 19:45:55,947 - __main__ - INFO - Collected 2 indicators
+2026-03-28 19:45:55,990 - __main__ - INFO - Starting collection from VirusTotalCollector
+2026-03-28 19:45:57,743 - collectors.base_collector - ERROR - Request failed: 405 Client Error: Method Not Allowed for url: https://www.virustotal.com/api/v3/files
+2026-03-28 19:45:57,743 - collectors.virus_total - ERROR - Error collecting from VirusTotal: 405 Client Error: Method Not Allowed for url: https://www.virustotal.com/api/v3/files
+2026-03-28 19:46:12,839 - collectors.base_collector - ERROR - Request failed: 404 Client Error: Not Found for url: https://www.virustotal.com/api/v3/ip_addresses
+2026-03-28 19:46:12,840 - collectors.virus_total - ERROR - Error collecting IPs from VirusTotal: 404 Client Error: Not Found for url: https://www.virustotal.com/api/v3/ip_addresses
+2026-03-28 19:46:12,842 - collectors.virus_total - INFO - Collected 0 indicators from VirusTotal
+2026-03-28 19:46:12,843 - __main__ - INFO - No indicators found
+2026-03-28 19:46:12,852 - __main__ - INFO - Starting collection from PublicThreatFeedCollector
+2026-03-28 19:46:21,537 - collectors.public_feed - INFO - Collected 20 indicators from public feeds
+2026-03-28 19:46:21,547 - __main__ - INFO - Collected 20 indicators
+2026-03-28 19:46:21,589 - database.db_manager - INFO - Added new indicator: 0.0.0.0 (domain)
+2026-03-28 19:46:21,598 - database.db_manager - INFO - Added new indicator: ad-assets.futurecdn.net (domain)
+2026-03-28 19:46:21,604 - database.db_manager - INFO - Added new indicator: ck.getcookiestxt.com (domain)
+2026-03-28 19:46:21,614 - database.db_manager - INFO - Added new indicator: eu1.clevertap-prod.com (domain)
+2026-03-28 19:46:21,623 - database.db_manager - INFO - Added new indicator: wizhumpgyros.com (domain)
+2026-03-28 19:46:21,630 - database.db_manager - INFO - Added new indicator: coccyxwickimp.com (domain)
+2026-03-28 19:46:21,639 - database.db_manager - INFO - Added new indicator: webmail-who-int.000webhostapp.com (domain)
+2026-03-28 19:46:21,647 - database.db_manager - INFO - Added new indicator: 010sec.com (domain)
+2026-03-28 19:46:21,655 - database.db_manager - INFO - Added new indicator: 01mspmd5yalky8.com (domain)
+2026-03-28 19:46:21,664 - database.db_manager - INFO - Added new indicator: 0byv9mgbn0.com (domain)
+2026-03-28 19:46:21,673 - database.db_manager - INFO - Added new indicator: ns6.0pendns.org (domain)
+2026-03-28 19:46:21,681 - database.db_manager - INFO - Added new indicator: dns.0pengl.com (domain)
+2026-03-28 19:46:21,690 - database.db_manager - INFO - Added new indicator: 12724.xyz (domain)
+2026-03-28 19:46:21,698 - database.db_manager - INFO - Added new indicator: 21736.xyz (domain)
+2026-03-28 19:46:21,706 - database.db_manager - INFO - Added new indicator: www.analytics.247sports.com (domain)
+2026-03-28 19:46:21,715 - database.db_manager - INFO - Added new indicator: 2no.co (domain)
+2026-03-28 19:46:21,723 - database.db_manager - INFO - Added new indicator: www.2no.co (domain)
+2026-03-28 19:46:21,732 - database.db_manager - INFO - Added new indicator: logitechlogitechglobal.112.2o7.net (domain)
+2026-03-28 19:46:21,741 - database.db_manager - INFO - Added new indicator: www.logitechlogitechglobal.112.2o7.net (domain)
+2026-03-28 19:46:21,749 - database.db_manager - INFO - Added new indicator: 2s11.com (domain)
+2026-03-28 19:46:21,749 - __main__ - INFO - Added 22 new indicators to database
+2026-03-28 19:46:21,766 - __main__ - INFO - Database statistics: {'total_indicators': 22, 'active_indicators': 22, 'by_severity': {'low': 0, 'medium': 20, 'high': 1, 'critical': 1}}
+2026-03-28 19:46:21,767 - __main__ - INFO - Collection cycle completed
+2026-03-28 19:46:21,767 - __main__ - INFO - ==================================================
+2026-03-28 19:58:49,432 - __main__ - INFO - All modules imported successfully
+2026-03-28 19:58:49,471 - database.db_manager - INFO - Database initialized at sqlite:///threat_intel.db
+2026-03-28 19:58:49,477 - __main__ - INFO - Example collector initialized
+2026-03-28 19:58:49,478 - __main__ - INFO - VirusTotal collector initialized with your API key
+2026-03-28 19:58:49,478 - __main__ - INFO - Public threat feed collector initialized
+2026-03-28 19:58:49,479 - __main__ - INFO - ThreatIntelBot initialized successfully
+2026-03-28 19:58:49,479 - __main__ - INFO - Database: sqlite:///threat_intel.db
+2026-03-28 19:58:49,479 - __main__ - INFO - ==================================================
+2026-03-28 19:58:49,479 - __main__ - INFO - Starting collection cycle
+2026-03-28 19:58:49,481 - __main__ - INFO - Starting collection from ExampleCollector
+2026-03-28 19:58:49,481 - collectors.example_collector - INFO - Collecting from ExampleCollector
+2026-03-28 19:58:49,481 - __main__ - INFO - Collected 2 indicators
+2026-03-28 19:58:49,529 - __main__ - INFO - Starting collection from VirusTotalCollector
+2026-03-28 19:58:52,289 - collectors.base_collector - ERROR - Request failed: 405 Client Error: Method Not Allowed for url: https://www.virustotal.com/api/v3/files
+2026-03-28 19:58:52,289 - collectors.virus_total - ERROR - Error collecting from VirusTotal: 405 Client Error: Method Not Allowed for url: https://www.virustotal.com/api/v3/files
+2026-03-28 19:59:08,946 - collectors.base_collector - ERROR - Request failed: 404 Client Error: Not Found for url: https://www.virustotal.com/api/v3/ip_addresses
+2026-03-28 19:59:08,947 - collectors.virus_total - ERROR - Error collecting IPs from VirusTotal: 404 Client Error: Not Found for url: https://www.virustotal.com/api/v3/ip_addresses
+2026-03-28 19:59:08,952 - collectors.virus_total - INFO - Collected 0 indicators from VirusTotal
+2026-03-28 19:59:08,952 - __main__ - INFO - No indicators found
+2026-03-28 19:59:08,964 - __main__ - INFO - Starting collection from PublicThreatFeedCollector
+2026-03-28 19:59:30,477 - collectors.base_collector - ERROR - Request failed: 404 Client Error: Not Found for url: https://rules.emergingthreats.net/blockrules/emerging-compromised-ip-blocks.txt
+2026-03-28 19:59:30,478 - collectors.public_feed - ERROR - Error collecting from emerging threats: 404 Client Error: Not Found for url: https://rules.emergingthreats.net/blockrules/emerging-compromised-ip-blocks.txt
+2026-03-28 19:59:30,481 - collectors.public_feed - INFO - Collected 30 indicators from public feeds
+2026-03-28 19:59:30,484 - __main__ - INFO - Collected 30 indicators
+2026-03-28 19:59:30,637 - database.db_manager - INFO - Added new indicator: ads234.com (domain)
+2026-03-28 19:59:30,647 - database.db_manager - INFO - Added new indicator: ads345.com (domain)
+2026-03-28 19:59:30,655 - database.db_manager - INFO - Added new indicator: www.ads234.com (domain)
+2026-03-28 19:59:30,662 - database.db_manager - INFO - Added new indicator: www.ads345.com (domain)
+2026-03-28 19:59:30,671 - database.db_manager - INFO - Added new indicator: media.fastclick.net (domain)
+2026-03-28 19:59:30,679 - database.db_manager - INFO - Added new indicator: cdn.fastclick.net (domain)
+2026-03-28 19:59:30,688 - database.db_manager - INFO - Added new indicator: 006.free-counter.co.uk (domain)
+2026-03-28 19:59:30,697 - database.db_manager - INFO - Added new indicator: 006.freecounters.co.uk (domain)
+2026-03-28 19:59:30,705 - database.db_manager - INFO - Added new indicator: 0stats.com (domain)
+2026-03-28 19:59:30,714 - database.db_manager - INFO - Added new indicator: 123counter.mycomputer.com (domain)
+2026-03-28 19:59:30,722 - database.db_manager - INFO - Added new indicator: 123counter.superstats.com (domain)
+2026-03-28 19:59:30,732 - database.db_manager - INFO - Added new indicator: 1ca.cqcounter.com (domain)
+2026-03-28 19:59:30,741 - database.db_manager - INFO - Added new indicator: 1uk.cqcounter.com (domain)
+2026-03-28 19:59:30,751 - database.db_manager - INFO - Added new indicator: 1us.cqcounter.com (domain)
+2026-03-28 19:59:30,759 - database.db_manager - INFO - Added new indicator: 1xxx.cqcounter.com (domain)
+2026-03-28 19:59:30,760 - __main__ - INFO - Added 32 new indicators to database
+2026-03-28 19:59:30,775 - __main__ - INFO - Database statistics: {'total_indicators': 37, 'active_indicators': 37, 'by_severity': {'low': 0, 'medium': 35, 'high': 1, 'critical': 1}}
+2026-03-28 19:59:30,776 - __main__ - INFO - Collection cycle completed
+2026-03-28 19:59:30,776 - __main__ - INFO - ==================================================
+2026-03-28 20:33:44,959 - __main__ - INFO - All modules imported successfully
+2026-03-28 20:33:45,005 - database.db_manager - INFO - Database initialized at sqlite:///threat_intel.db
+2026-03-28 20:33:45,009 - __main__ - INFO - Example collector initialized
+2026-03-28 20:33:45,010 - __main__ - INFO - VirusTotal collector initialized with your API key
+2026-03-28 20:33:45,010 - __main__ - INFO - Public threat feed collector initialized
+2026-03-28 20:33:45,010 - __main__ - INFO - ThreatIntelBot initialized successfully
+2026-03-28 20:33:45,011 - __main__ - INFO - Database: sqlite:///threat_intel.db
+2026-03-28 20:33:45,011 - __main__ - INFO - ==================================================
+2026-03-28 20:33:45,011 - __main__ - INFO - Starting collection cycle
+2026-03-28 20:33:45,012 - __main__ - INFO - Starting collection from ExampleCollector
+2026-03-28 20:33:45,012 - collectors.example_collector - INFO - Collecting from ExampleCollector
+2026-03-28 20:33:45,013 - __main__ - INFO - Collected 2 indicators
+2026-03-28 20:33:45,031 - __main__ - INFO - Starting collection from VirusTotalCollector
+2026-03-28 20:33:46,968 - collectors.base_collector - ERROR - Request failed: 405 Client Error: Method Not Allowed for url: https://www.virustotal.com/api/v3/files
+2026-03-28 20:33:46,968 - collectors.virus_total - ERROR - Error collecting from VirusTotal: 405 Client Error: Method Not Allowed for url: https://www.virustotal.com/api/v3/files
+2026-03-28 20:34:01,640 - collectors.base_collector - ERROR - Request failed: 404 Client Error: Not Found for url: https://www.virustotal.com/api/v3/ip_addresses
+2026-03-28 20:34:01,641 - collectors.virus_total - ERROR - Error collecting IPs from VirusTotal: 404 Client Error: Not Found for url: https://www.virustotal.com/api/v3/ip_addresses
+2026-03-28 20:34:01,645 - collectors.virus_total - INFO - Collected 0 indicators from VirusTotal
+2026-03-28 20:34:01,645 - __main__ - INFO - No indicators found
+2026-03-28 20:34:01,657 - __main__ - INFO - Starting collection from PublicThreatFeedCollector
+2026-03-28 20:34:22,230 - collectors.base_collector - ERROR - Request failed: 404 Client Error: Not Found for url: https://rules.emergingthreats.net/blockrules/emerging-compromised-ip-blocks.txt
+2026-03-28 20:34:22,231 - collectors.public_feed - ERROR - Error collecting from emerging threats: 404 Client Error: Not Found for url: https://rules.emergingthreats.net/blockrules/emerging-compromised-ip-blocks.txt
+2026-03-28 20:34:22,234 - collectors.public_feed - INFO - Collected 30 indicators from public feeds
+2026-03-28 20:34:22,239 - __main__ - INFO - Collected 30 indicators
+2026-03-28 20:34:22,631 - __main__ - INFO - Added 32 new indicators to database
+2026-03-28 20:34:22,659 - __main__ - INFO - Database statistics: {'total_indicators': 37, 'active_indicators': 37, 'by_severity': {'low': 0, 'medium': 35, 'high': 1, 'critical': 1}}
+2026-03-28 20:34:22,660 - __main__ - INFO - Collection cycle completed
+2026-03-28 20:34:22,660 - __main__ - INFO - ==================================================
+2026-03-28 20:35:41,310 - __main__ - INFO - All modules imported successfully
+2026-03-28 20:36:03,947 - __main__ - INFO - All modules imported successfully
+2026-03-28 20:36:42,279 - __main__ - ERROR - Error importing modules: No module named 'collectors.alien_vault'
+2026-03-28 20:37:38,483 - __main__ - ERROR - Error importing modules: No module named 'collectors.urlhaus'
+2026-03-28 20:39:27,662 - __main__ - ERROR - Error importing modules: No module named 'collectors.urlhaus'
+2026-03-28 20:39:53,254 - __main__ - INFO - All modules imported successfully
+2026-03-28 20:39:53,329 - database.db_manager - INFO - Database initialized at sqlite:///threat_intel.db
+2026-03-28 20:39:53,329 - __main__ - INFO - ✅ Public threat feed collector initialized
+2026-03-28 20:39:53,330 - __main__ - INFO - ✅ URLhaus collector initialized
+2026-03-28 20:39:53,330 - __main__ - INFO - ✅ VirusTotal collector initialized
+2026-03-28 20:39:53,331 - __main__ - INFO - ✅ AbuseIPDB collector initialized
+2026-03-28 20:39:53,331 - __main__ - INFO - ✅ AlienVault OTX collector initialized
+2026-03-28 20:39:53,332 - __main__ - INFO - ✅ Example collector initialized
+2026-03-28 20:39:53,332 - __main__ - INFO - ============================================================
+2026-03-28 20:39:53,333 - __main__ - INFO - 🚀 THREATINTELBOT - COMPLETE EDITION
+2026-03-28 20:39:53,333 - __main__ - INFO - ✅ Active Collectors: 6
+2026-03-28 20:39:53,333 - __main__ - INFO - 📊 Database: sqlite:///threat_intel.db
+2026-03-28 20:39:53,334 - __main__ - INFO - ============================================================
+2026-03-28 20:39:53,334 - __main__ - INFO - 
+============================================================
+2026-03-28 20:39:53,334 - __main__ - INFO - 🚀 STARTING THREAT COLLECTION CYCLE
+2026-03-28 20:39:53,335 - __main__ - INFO - ============================================================
+2026-03-28 20:39:53,335 - __main__ - INFO - 📡 Collecting from PublicThreatFeedCollector
+2026-03-28 20:39:55,245 - collectors.public_feed - INFO - Collected 20 indicators from public feeds
+2026-03-28 20:39:55,256 - __main__ - INFO -    ✓ Found 20 new indicators
+2026-03-28 20:39:55,276 - __main__ - INFO - 📡 Collecting from URLhausCollector
+2026-03-28 20:39:57,146 - collectors.urlhaus - INFO - Collected 8 indicators from URLhaus
+2026-03-28 20:39:57,154 - __main__ - INFO -    ✓ Found 8 new indicators
+2026-03-28 20:39:57,166 - __main__ - INFO - 📡 Collecting from VirusTotalCollector
+2026-03-28 20:39:58,925 - collectors.base_collector - ERROR - Request failed: 405 Client Error: Method Not Allowed for url: https://www.virustotal.com/api/v3/files
+2026-03-28 20:39:58,926 - collectors.virus_total - ERROR - Error collecting from VirusTotal: 405 Client Error: Method Not Allowed for url: https://www.virustotal.com/api/v3/files
+2026-03-28 20:40:14,081 - collectors.base_collector - ERROR - Request failed: 404 Client Error: Not Found for url: https://www.virustotal.com/api/v3/ip_addresses
+2026-03-28 20:40:14,082 - collectors.virus_total - ERROR - Error collecting IPs from VirusTotal: 404 Client Error: Not Found for url: https://www.virustotal.com/api/v3/ip_addresses
+2026-03-28 20:40:14,086 - collectors.virus_total - INFO - Collected 0 indicators from VirusTotal
+2026-03-28 20:40:14,086 - __main__ - INFO -    ○ No indicators found
+2026-03-28 20:40:14,096 - __main__ - INFO - 📡 Collecting from AbuseIPDBCollector
+2026-03-28 20:40:16,725 - collectors.base_collector - ERROR - Request failed: 422 Client Error: Unprocessable Entity for url: https://api.abuseipdb.com/api/v2/check-block?confidenceMinimum=80&limit=20
+2026-03-28 20:40:45,698 - collectors.abuse_ipdb - INFO - Collected 2 indicators from AbuseIPDB
+2026-03-28 20:40:45,701 - __main__ - INFO -    ✓ Found 2 new indicators
+2026-03-28 20:40:45,711 - __main__ - INFO - 📡 Collecting from AlienVaultCollector
+2026-03-28 20:40:53,664 - collectors.alien_vault - INFO - Collected 1 indicators from AlienVault OTX
+2026-03-28 20:40:53,668 - __main__ - INFO -    ✓ Found 1 new indicators
+2026-03-28 20:40:53,679 - __main__ - INFO - 📡 Collecting from ExampleCollector
+2026-03-28 20:40:53,679 - collectors.example_collector - INFO - Collecting from ExampleCollector
+2026-03-28 20:40:53,680 - __main__ - INFO -    ✓ Found 2 new indicators
+2026-03-28 20:40:53,899 - database.db_manager - INFO - Added new indicator: 30-day-change.com (domain)
+2026-03-28 20:40:53,910 - database.db_manager - INFO - Added new indicator: url (url)
+2026-03-28 20:40:53,921 - database.db_manager - INFO - Added new indicator: http://85.239.147.6/files/7048186296/a8cOT32.exe (url)
+2026-03-28 20:40:53,933 - database.db_manager - INFO - Added new indicator: https://git33.matchexact.in.net/verification.google (url)
+2026-03-28 20:40:53,946 - database.db_manager - INFO - Added new indicator: http://85.239.147.6/files/7359455182/S5AKPxu.exe (url)
+2026-03-28 20:40:53,959 - database.db_manager - INFO - Added new indicator: https://patternprint.productter.in.net/verification.google (url)
+2026-03-28 20:40:53,971 - database.db_manager - INFO - Added new indicator: http://120.28.222.207:55994/i (url)
+2026-03-28 20:40:53,983 - database.db_manager - INFO - Added new indicator: http://120.28.197.150:60037/bin.sh (url)
+2026-03-28 20:40:53,994 - database.db_manager - INFO - Added new indicator: https://circuittraile.productter.in.net/verification.google (url)
+2026-03-28 20:40:54,004 - database.db_manager - INFO - Added new indicator: 45.155.205.233 (ip)
+2026-03-28 20:40:54,015 - database.db_manager - INFO - Added new indicator: 193.56.28.121 (ip)
+2026-03-28 20:40:54,027 - database.db_manager - INFO - Added new indicator: fruitbrat.com (domain)
+2026-03-28 20:40:54,048 - __main__ - INFO - 
+✅ Added 33 new indicators to database
+2026-03-28 20:40:54,066 - __main__ - INFO - 
+📊 DATABASE STATISTICS:
+2026-03-28 20:40:54,066 - __main__ - INFO -    Total Indicators: 49
+2026-03-28 20:40:54,066 - __main__ - INFO -    🔴 Critical: 1
+2026-03-28 20:40:54,067 - __main__ - INFO -    🟠 High: 9
+2026-03-28 20:40:54,067 - __main__ - INFO -    🟡 Medium: 37
+2026-03-28 20:40:54,068 - __main__ - INFO -    🟢 Low: 2
+2026-03-28 20:40:54,068 - __main__ - INFO - ============================================================
+
+2026-03-28 20:42:40,652 - __main__ - INFO - All modules imported successfully
+2026-03-28 20:42:40,695 - database.db_manager - INFO - Database initialized at sqlite:///threat_intel.db
+2026-03-28 20:42:40,696 - __main__ - INFO - ✅ Public threat feed collector initialized
+2026-03-28 20:42:40,696 - __main__ - INFO - ✅ URLhaus collector initialized
+2026-03-28 20:42:40,696 - __main__ - INFO - ✅ VirusTotal collector initialized
+2026-03-28 20:42:40,697 - __main__ - INFO - ✅ AbuseIPDB collector initialized
+2026-03-28 20:42:40,697 - __main__ - INFO - ✅ AlienVault OTX collector initialized
+2026-03-28 20:42:40,698 - __main__ - INFO - ✅ Example collector initialized
+2026-03-28 20:42:40,698 - __main__ - INFO - ============================================================
+2026-03-28 20:42:40,698 - __main__ - INFO - 🚀 THREATINTELBOT - COMPLETE EDITION
+2026-03-28 20:42:40,699 - __main__ - INFO - ✅ Active Collectors: 6
+2026-03-28 20:42:40,699 - __main__ - INFO - 📊 Database: sqlite:///threat_intel.db
+2026-03-28 20:42:40,700 - __main__ - INFO - ============================================================
+2026-03-28 20:42:40,700 - __main__ - INFO - 
+============================================================
+2026-03-28 20:42:40,701 - __main__ - INFO - 🚀 STARTING THREAT COLLECTION CYCLE
+2026-03-28 20:42:40,701 - __main__ - INFO - ============================================================
+2026-03-28 20:42:40,701 - __main__ - INFO - 📡 Collecting from PublicThreatFeedCollector
+2026-03-28 20:42:43,361 - collectors.public_feed - INFO - Collected 20 indicators from public feeds
+2026-03-28 20:42:43,370 - __main__ - INFO -    ✓ Found 20 new indicators
+2026-03-28 20:42:43,389 - __main__ - INFO - 📡 Collecting from URLhausCollector
+2026-03-28 20:42:45,221 - collectors.urlhaus - INFO - Collected 8 indicators from URLhaus
+2026-03-28 20:42:45,229 - __main__ - INFO -    ✓ Found 8 new indicators
+2026-03-28 20:42:45,239 - __main__ - INFO - 📡 Collecting from VirusTotalCollector
+2026-03-28 20:45:18,155 - collectors.virus_total - INFO - Collected 11 indicators from VirusTotal
+2026-03-28 20:45:18,159 - __main__ - INFO -    ✓ Found 11 new indicators
+2026-03-28 20:45:18,171 - __main__ - INFO - 📡 Collecting from AbuseIPDBCollector
+2026-03-28 20:45:49,035 - collectors.abuse_ipdb - INFO - Collected 2 indicators from AbuseIPDB
+2026-03-28 20:45:49,037 - __main__ - INFO -    ✓ Found 2 new indicators
+2026-03-28 20:45:49,049 - __main__ - INFO - 📡 Collecting from AlienVaultCollector
+2026-03-28 20:46:00,743 - collectors.alien_vault - INFO - Collected 1 indicators from AlienVault OTX
+2026-03-28 20:46:00,747 - __main__ - INFO -    ✓ Found 1 new indicators
+2026-03-28 20:46:00,758 - __main__ - INFO - 📡 Collecting from ExampleCollector
+2026-03-28 20:46:00,759 - collectors.example_collector - INFO - Collecting from ExampleCollector
+2026-03-28 20:46:00,759 - __main__ - INFO -    ✓ Found 2 new indicators
+2026-03-28 20:46:01,011 - database.db_manager - INFO - Added new indicator: http://27.37.215.195:36801/i (url)
+2026-03-28 20:46:01,024 - database.db_manager - INFO - Added new indicator: https://binscree.matchexact.in.net/verification.google (url)
+2026-03-28 20:46:01,115 - database.db_manager - INFO - Added new indicator: 94.102.61.78 (ip)
+2026-03-28 20:46:01,128 - database.db_manager - INFO - Added new indicator: 185.244.149.86 (ip)
+2026-03-28 20:46:01,141 - database.db_manager - INFO - Added new indicator: 5.188.87.58 (ip)
+2026-03-28 20:46:01,255 - __main__ - INFO - 
+✅ Added 44 new indicators to database
+2026-03-28 20:46:01,280 - __main__ - INFO - 
+📊 DATABASE STATISTICS:
+2026-03-28 20:46:01,281 - __main__ - INFO -    Total Indicators: 54
+2026-03-28 20:46:01,281 - __main__ - INFO -    🔴 Critical: 1
+2026-03-28 20:46:01,282 - __main__ - INFO -    🟠 High: 11
+2026-03-28 20:46:01,282 - __main__ - INFO -    🟡 Medium: 33
+2026-03-28 20:46:01,283 - __main__ - INFO -    🟢 Low: 9
+2026-03-28 20:46:01,283 - __main__ - INFO - ============================================================
+
+2026-03-28 20:59:00,372 - __main__ - INFO - All modules imported successfully
+2026-03-28 20:59:00,441 - database.db_manager - INFO - Database initialized at sqlite:///threat_intel.db
+2026-03-28 20:59:00,441 - __main__ - INFO - ✅ Public threat feed collector initialized
+2026-03-28 20:59:00,442 - __main__ - INFO - ✅ URLhaus collector initialized
+2026-03-28 20:59:00,442 - __main__ - INFO - ✅ VirusTotal collector initialized
+2026-03-28 20:59:00,442 - __main__ - INFO - ✅ AbuseIPDB collector initialized
+2026-03-28 20:59:00,443 - __main__ - INFO - ✅ AlienVault OTX collector initialized
+2026-03-28 20:59:00,443 - __main__ - INFO - ✅ Example collector initialized
+2026-03-28 20:59:00,444 - __main__ - INFO - ============================================================
+2026-03-28 20:59:00,444 - __main__ - INFO - 🚀 THREATINTELBOT - COMPLETE EDITION
+2026-03-28 20:59:00,444 - __main__ - INFO - ✅ Active Collectors: 6
+2026-03-28 20:59:00,445 - __main__ - INFO - 📊 Database: sqlite:///threat_intel.db
+2026-03-28 20:59:00,445 - __main__ - INFO - ============================================================
+2026-03-28 20:59:00,446 - __main__ - INFO - 
+============================================================
+2026-03-28 20:59:00,446 - __main__ - INFO - 🚀 STARTING THREAT COLLECTION CYCLE
+2026-03-28 20:59:00,446 - __main__ - INFO - ============================================================
+2026-03-28 20:59:00,446 - __main__ - INFO - 📡 Collecting from PublicThreatFeedCollector
+2026-03-28 20:59:02,230 - collectors.public_feed - INFO - Collected 20 indicators from public feeds
+2026-03-28 20:59:02,242 - __main__ - INFO -    ✓ Found 20 new indicators
+2026-03-28 20:59:02,262 - __main__ - INFO - 📡 Collecting from URLhausCollector
+2026-03-28 20:59:04,311 - collectors.urlhaus - INFO - Collected 8 indicators from URLhaus
+2026-03-28 20:59:04,316 - __main__ - INFO -    ✓ Found 8 new indicators
+2026-03-28 20:59:04,327 - __main__ - INFO - 📡 Collecting from VirusTotalCollector
+2026-03-28 21:00:01,564 - __main__ - INFO - 
+👋 Bot stopped by user
+2026-03-28 21:01:22,633 - __main__ - INFO - ✅ All modules imported successfully
+2026-03-28 21:01:22,675 - database.db_manager - INFO - Database initialized at sqlite:///threat_intel.db
+2026-03-28 21:01:22,676 - __main__ - INFO - ✅ Google Dorking collector initialized
+2026-03-28 21:01:22,676 - __main__ - INFO - ✅ Public threat feed collector initialized
+2026-03-28 21:01:22,676 - __main__ - INFO - ✅ VirusTotal collector initialized
+2026-03-28 21:01:22,677 - __main__ - INFO - ✅ AbuseIPDB collector initialized
+2026-03-28 21:01:22,677 - __main__ - INFO - ✅ AlienVault OTX collector initialized
+2026-03-28 21:01:22,678 - __main__ - INFO - ✅ Example collector initialized
+2026-03-28 21:01:22,678 - __main__ - INFO - ============================================================
+2026-03-28 21:01:22,679 - __main__ - INFO - 🚀 THREATINTELBOT - COMPLETE EDITION
+2026-03-28 21:01:22,679 - __main__ - INFO - 🔥 Features: VirusTotal | AbuseIPDB | AlienVault OTX | Google Dorking
+2026-03-28 21:01:22,680 - __main__ - INFO - ✅ Active Collectors: 6
+2026-03-28 21:01:22,680 - __main__ - INFO - 📊 Database: sqlite:///threat_intel.db
+2026-03-28 21:01:22,681 - __main__ - INFO - ============================================================
+2026-03-28 21:01:22,681 - __main__ - INFO - 
+============================================================
+2026-03-28 21:01:22,681 - __main__ - INFO - 🚀 STARTING THREAT COLLECTION CYCLE
+2026-03-28 21:01:22,682 - __main__ - INFO - ============================================================
+2026-03-28 21:01:22,682 - __main__ - INFO - 📡 Collecting from GoogleDorkingCollector
+2026-03-28 21:01:22,684 - collectors.google_dorking - INFO - 🔍 Starting Google Dorking Collection
+2026-03-28 21:01:22,684 - collectors.google_dorking - INFO -   Scanning category: Exposed Passwords
+2026-03-28 21:01:37,644 - collectors.google_dorking - INFO -   Scanning category: Vulnerable Apps
+2026-03-28 21:01:49,912 - __main__ - INFO - ✅ All modules imported successfully
+2026-03-28 21:01:49,954 - database.db_manager - INFO - Database initialized at sqlite:///threat_intel.db
+2026-03-28 21:01:49,955 - __main__ - INFO - ✅ Google Dorking collector initialized
+2026-03-28 21:01:49,955 - __main__ - INFO - ✅ Public threat feed collector initialized
+2026-03-28 21:01:49,956 - __main__ - INFO - ✅ VirusTotal collector initialized
+2026-03-28 21:01:49,956 - __main__ - INFO - ✅ AbuseIPDB collector initialized
+2026-03-28 21:01:49,957 - __main__ - INFO - ✅ AlienVault OTX collector initialized
+2026-03-28 21:01:49,957 - __main__ - INFO - ✅ Example collector initialized
+2026-03-28 21:01:49,957 - __main__ - INFO - ============================================================
+2026-03-28 21:01:49,959 - __main__ - INFO - 🚀 THREATINTELBOT - COMPLETE EDITION
+2026-03-28 21:01:49,959 - __main__ - INFO - 🔥 Features: VirusTotal | AbuseIPDB | AlienVault OTX | Google Dorking
+2026-03-28 21:01:49,959 - __main__ - INFO - ✅ Active Collectors: 6
+2026-03-28 21:01:49,959 - __main__ - INFO - 📊 Database: sqlite:///threat_intel.db
+2026-03-28 21:01:49,960 - __main__ - INFO - ============================================================
+2026-03-28 21:01:49,960 - __main__ - INFO - 
+============================================================
+2026-03-28 21:01:49,961 - __main__ - INFO - 🚀 STARTING THREAT COLLECTION CYCLE
+2026-03-28 21:01:49,961 - __main__ - INFO - ============================================================
+2026-03-28 21:01:49,963 - __main__ - INFO - 📡 Collecting from GoogleDorkingCollector
+2026-03-28 21:01:49,963 - collectors.google_dorking - INFO - 🔍 Starting Google Dorking Collection
+2026-03-28 21:01:49,963 - collectors.google_dorking - INFO -   Scanning category: Exposed Passwords
+2026-03-28 21:01:53,058 - collectors.google_dorking - INFO -   Scanning category: Exposed Data
+2026-03-28 21:02:05,001 - collectors.google_dorking - INFO -   Scanning category: Vulnerable Apps
+2026-03-28 21:02:08,608 - collectors.google_dorking - INFO -   Scanning category: Security Cameras
+2026-03-28 21:02:24,530 - collectors.google_dorking - INFO -   Scanning category: Exposed Data
+2026-03-28 21:02:24,621 - collectors.google_dorking - INFO -   Scanning category: Government Leaks
+2026-03-28 21:02:43,530 - collectors.google_dorking - INFO - ✅ Collected 0 Google Dorking findings
+2026-03-28 21:02:43,531 - __main__ - INFO -    ○ No indicators found
+2026-03-28 21:02:43,561 - __main__ - INFO - 📡 Collecting from PublicThreatFeedCollector
+2026-03-28 21:02:45,421 - collectors.public_feed - INFO - Collected 20 indicators from public feeds
+2026-03-28 21:02:45,431 - __main__ - INFO -    ✓ Found 20 new indicators
+2026-03-28 21:02:45,445 - __main__ - INFO - 📡 Collecting from VirusTotalCollector
+2026-03-28 21:02:47,133 - collectors.google_dorking - INFO -   Scanning category: Security Cameras
+2026-03-28 21:03:04,706 - collectors.google_dorking - INFO -   Scanning category: Government Leaks
+2026-03-28 21:03:22,703 - collectors.google_dorking - INFO - ✅ Collected 0 Google Dorking findings
+2026-03-28 21:03:22,704 - __main__ - INFO -    ○ No indicators found
+2026-03-28 21:03:22,727 - __main__ - INFO - 📡 Collecting from PublicThreatFeedCollector
+2026-03-28 21:03:25,534 - collectors.public_feed - INFO - Collected 20 indicators from public feeds
+2026-03-28 21:03:25,545 - __main__ - INFO -    ✓ Found 20 new indicators
+2026-03-28 21:03:25,557 - __main__ - INFO - 📡 Collecting from VirusTotalCollector
+2026-03-28 21:04:24,048 - __main__ - INFO - 
+👋 Bot stopped by user
+2026-03-28 21:05:59,185 - collectors.virus_total - INFO - Collected 11 indicators from VirusTotal
+2026-03-28 21:05:59,188 - __main__ - INFO -    ✓ Found 11 new indicators
+2026-03-28 21:05:59,201 - __main__ - INFO - 📡 Collecting from AbuseIPDBCollector
+2026-03-28 21:06:37,640 - collectors.abuse_ipdb - INFO - Collected 2 indicators from AbuseIPDB
+2026-03-28 21:06:37,643 - __main__ - INFO -    ✓ Found 2 new indicators
+2026-03-28 21:06:37,655 - __main__ - INFO - 📡 Collecting from AlienVaultCollector
+2026-03-28 21:06:48,498 - collectors.alien_vault - INFO - Collected 1 indicators from AlienVault OTX
+2026-03-28 21:06:48,502 - __main__ - INFO -    ✓ Found 1 new indicators
+2026-03-28 21:06:48,514 - __main__ - INFO - 📡 Collecting from ExampleCollector
+2026-03-28 21:06:48,515 - collectors.example_collector - INFO - Collecting from ExampleCollector
+2026-03-28 21:06:48,516 - __main__ - INFO -    ✓ Found 2 new indicators
+2026-03-28 21:06:48,839 - __main__ - INFO - 
+✅ Added 36 new indicators to database
+2026-03-28 21:06:48,857 - __main__ - INFO - 
+📊 DATABASE STATISTICS:
+2026-03-28 21:06:48,858 - __main__ - INFO -    Total Indicators: 54
+2026-03-28 21:06:48,858 - __main__ - INFO -    🔴 Critical: 1
+2026-03-28 21:06:48,858 - __main__ - INFO -    🟠 High: 11
+2026-03-28 21:06:48,859 - __main__ - INFO -    🟡 Medium: 33
+2026-03-28 21:06:48,859 - __main__ - INFO -    🟢 Low: 9
+2026-03-28 21:06:48,859 - __main__ - INFO - ============================================================
+
+2026-03-28 21:09:08,599 - __main__ - INFO - ✅ All modules imported successfully
+2026-03-28 21:09:08,634 - database.db_manager - INFO - Database initialized at sqlite:///threat_intel.db
+2026-03-28 21:09:08,635 - __main__ - INFO - ✅ Google Dorking collector initialized
+2026-03-28 21:09:08,636 - __main__ - INFO - ✅ Public threat feed collector initialized
+2026-03-28 21:09:08,636 - __main__ - INFO - ✅ VirusTotal collector initialized
+2026-03-28 21:09:08,637 - __main__ - INFO - ✅ AbuseIPDB collector initialized
+2026-03-28 21:09:08,637 - __main__ - INFO - ✅ AlienVault OTX collector initialized
+2026-03-28 21:09:08,637 - __main__ - INFO - ✅ Example collector initialized
+2026-03-28 21:09:08,637 - __main__ - INFO - ============================================================
+2026-03-28 21:09:08,638 - __main__ - INFO - 🚀 THREATINTELBOT - COMPLETE EDITION
+2026-03-28 21:09:08,638 - __main__ - INFO - 🔥 Features: VirusTotal | AbuseIPDB | AlienVault OTX | Google Dorking
+2026-03-28 21:09:08,638 - __main__ - INFO - ✅ Active Collectors: 6
+2026-03-28 21:09:08,638 - __main__ - INFO - 📊 Database: sqlite:///threat_intel.db
+2026-03-28 21:09:08,639 - __main__ - INFO - ============================================================
+2026-03-28 21:09:08,639 - __main__ - INFO - 
+============================================================
+2026-03-28 21:09:08,639 - __main__ - INFO - 🚀 STARTING THREAT COLLECTION CYCLE
+2026-03-28 21:09:08,639 - __main__ - INFO - ============================================================
+2026-03-28 21:09:08,640 - __main__ - INFO - 📡 Collecting from GoogleDorkingCollector
+2026-03-28 21:09:08,640 - collectors.google_dorking - INFO - 🔍 Starting Google Dorking Collection
+2026-03-28 21:09:08,640 - collectors.google_dorking - INFO -   Scanning category: Exposed Passwords
+2026-03-28 21:09:34,331 - collectors.google_dorking - INFO -   Scanning category: Vulnerable Apps
+2026-03-28 21:09:51,430 - collectors.google_dorking - INFO -   Scanning category: Exposed Data
+2026-03-28 21:10:18,122 - collectors.google_dorking - INFO -   Scanning category: Security Cameras
+2026-03-28 21:10:36,807 - collectors.google_dorking - INFO -   Scanning category: Government Leaks
+2026-03-28 21:10:55,019 - collectors.google_dorking - INFO - ✅ Collected 0 Google Dorking findings
+2026-03-28 21:10:55,019 - __main__ - INFO -    ○ No indicators found
+2026-03-28 21:10:55,042 - __main__ - INFO - 📡 Collecting from PublicThreatFeedCollector
+2026-03-28 21:10:58,032 - collectors.public_feed - INFO - Collected 20 indicators from public feeds
+2026-03-28 21:10:58,040 - __main__ - INFO -    ✓ Found 20 new indicators
+2026-03-28 21:10:58,050 - __main__ - INFO - 📡 Collecting from VirusTotalCollector
+2026-03-28 21:12:01,852 - __main__ - INFO - ✅ All modules imported successfully
+2026-03-28 21:12:01,892 - database.db_manager - INFO - Database initialized at sqlite:///threat_intel.db
+2026-03-28 21:12:01,892 - __main__ - INFO - ✅ Google Dorking collector initialized
+2026-03-28 21:12:01,893 - __main__ - INFO - ✅ Public threat feed collector initialized
+2026-03-28 21:12:01,893 - __main__ - INFO - ✅ VirusTotal collector initialized
+2026-03-28 21:12:01,893 - __main__ - INFO - ✅ AbuseIPDB collector initialized
+2026-03-28 21:12:01,894 - __main__ - INFO - ✅ AlienVault OTX collector initialized
+2026-03-28 21:12:01,894 - __main__ - INFO - ✅ Example collector initialized
+2026-03-28 21:12:01,895 - __main__ - INFO - ============================================================
+2026-03-28 21:12:01,895 - __main__ - INFO - 🚀 THREATINTELBOT - COMPLETE EDITION
+2026-03-28 21:12:01,895 - __main__ - INFO - 🔥 Features: VirusTotal | AbuseIPDB | AlienVault OTX | Google Dorking
+2026-03-28 21:12:01,896 - __main__ - INFO - ✅ Active Collectors: 6
+2026-03-28 21:12:01,896 - __main__ - INFO - 📊 Database: sqlite:///threat_intel.db
+2026-03-28 21:12:01,897 - __main__ - INFO - ============================================================
+2026-03-28 21:12:01,897 - __main__ - INFO - 
+============================================================
+2026-03-28 21:12:01,897 - __main__ - INFO - 🚀 STARTING THREAT COLLECTION CYCLE
+2026-03-28 21:12:01,898 - __main__ - INFO - ============================================================
+2026-03-28 21:12:01,898 - __main__ - INFO - 📡 Collecting from GoogleDorkingCollector
+2026-03-28 21:12:01,898 - collectors.google_dorking - INFO - 🔍 Starting Google Dorking Collection
+2026-03-28 21:12:01,899 - collectors.google_dorking - INFO -   Scanning category: Exposed Passwords
+2026-03-28 21:12:20,607 - collectors.google_dorking - INFO -   Scanning category: Vulnerable Apps
+2026-03-28 21:12:39,595 - collectors.google_dorking - INFO -   Scanning category: Exposed Data
+2026-03-28 21:12:56,976 - collectors.google_dorking - INFO -   Scanning category: Security Cameras
+2026-03-28 21:13:14,710 - collectors.google_dorking - INFO -   Scanning category: Government Leaks
+2026-03-28 21:13:31,445 - collectors.virus_total - INFO - Collected 11 indicators from VirusTotal
+2026-03-28 21:13:31,448 - __main__ - INFO -    ✓ Found 11 new indicators
+2026-03-28 21:13:31,463 - __main__ - INFO - 📡 Collecting from AbuseIPDBCollector
+2026-03-28 21:13:34,151 - collectors.google_dorking - INFO - ✅ Collected 0 Google Dorking findings
+2026-03-28 21:13:34,152 - __main__ - INFO -    ○ No indicators found
+2026-03-28 21:13:34,170 - __main__ - INFO - 📡 Collecting from PublicThreatFeedCollector
+2026-03-28 21:13:38,172 - collectors.public_feed - INFO - Collected 20 indicators from public feeds
+2026-03-28 21:13:38,182 - __main__ - INFO -    ✓ Found 20 new indicators
+2026-03-28 21:13:38,194 - __main__ - INFO - 📡 Collecting from VirusTotalCollector
+2026-03-28 21:14:21,129 - collectors.abuse_ipdb - INFO - Collected 2 indicators from AbuseIPDB
+2026-03-28 21:14:21,132 - __main__ - INFO -    ✓ Found 2 new indicators
+2026-03-28 21:14:21,144 - __main__ - INFO - 📡 Collecting from AlienVaultCollector
+2026-03-28 21:14:33,440 - collectors.alien_vault - INFO - Collected 1 indicators from AlienVault OTX
+2026-03-28 21:14:33,443 - __main__ - INFO -    ✓ Found 1 new indicators
+2026-03-28 21:14:33,454 - __main__ - INFO - 📡 Collecting from ExampleCollector
+2026-03-28 21:14:33,454 - collectors.example_collector - INFO - Collecting from ExampleCollector
+2026-03-28 21:14:33,454 - __main__ - INFO -    ✓ Found 2 new indicators
+2026-03-28 21:14:33,762 - __main__ - INFO - 
+✅ Added 36 new indicators to database
+2026-03-28 21:14:33,780 - __main__ - INFO - 
+📊 DATABASE STATISTICS:
+2026-03-28 21:14:33,780 - __main__ - INFO -    Total Indicators: 54
+2026-03-28 21:14:33,781 - __main__ - INFO -    🔴 Critical: 1
+2026-03-28 21:14:33,781 - __main__ - INFO -    🟠 High: 11
+2026-03-28 21:14:33,782 - __main__ - INFO -    🟡 Medium: 33
+2026-03-28 21:14:33,782 - __main__ - INFO -    🟢 Low: 9
+2026-03-28 21:14:33,783 - __main__ - INFO - ============================================================
+
+2026-03-28 21:16:11,163 - collectors.virus_total - INFO - Collected 11 indicators from VirusTotal
+2026-03-28 21:16:11,167 - __main__ - INFO -    ✓ Found 11 new indicators
+2026-03-28 21:16:11,178 - __main__ - INFO - 📡 Collecting from AbuseIPDBCollector
+2026-03-28 21:16:43,015 - collectors.abuse_ipdb - INFO - Collected 2 indicators from AbuseIPDB
+2026-03-28 21:16:43,019 - __main__ - INFO -    ✓ Found 2 new indicators
+2026-03-28 21:16:43,029 - __main__ - INFO - 📡 Collecting from AlienVaultCollector
+2026-03-28 21:16:51,404 - collectors.alien_vault - INFO - Collected 1 indicators from AlienVault OTX
+2026-03-28 21:16:51,407 - __main__ - INFO -    ✓ Found 1 new indicators
+2026-03-28 21:16:51,418 - __main__ - INFO - 📡 Collecting from ExampleCollector
+2026-03-28 21:16:51,419 - collectors.example_collector - INFO - Collecting from ExampleCollector
+2026-03-28 21:16:51,419 - __main__ - INFO -    ✓ Found 2 new indicators
+2026-03-28 21:16:51,741 - __main__ - INFO - 
+✅ Added 36 new indicators to database
+2026-03-28 21:16:51,761 - __main__ - INFO - 
+📊 DATABASE STATISTICS:
+2026-03-28 21:16:51,762 - __main__ - INFO -    Total Indicators: 54
+2026-03-28 21:16:51,762 - __main__ - INFO -    🔴 Critical: 1
+2026-03-28 21:16:51,762 - __main__ - INFO -    🟠 High: 11
+2026-03-28 21:16:51,763 - __main__ - INFO -    🟡 Medium: 33
+2026-03-28 21:16:51,763 - __main__ - INFO -    🟢 Low: 9
+2026-03-28 21:16:51,763 - __main__ - INFO - ============================================================
+
+2026-03-28 21:21:56,557 - __main__ - INFO - ✅ All modules imported successfully
+2026-03-28 21:21:56,604 - database.db_manager - INFO - Database initialized at sqlite:///threat_intel.db
+2026-03-28 21:21:56,605 - __main__ - INFO - ✅ Google Dorking collector initialized
+2026-03-28 21:21:56,605 - __main__ - INFO - ✅ Public threat feed collector initialized
+2026-03-28 21:21:56,606 - __main__ - INFO - ✅ VirusTotal collector initialized
+2026-03-28 21:21:56,606 - __main__ - INFO - ✅ AbuseIPDB collector initialized
+2026-03-28 21:21:56,606 - __main__ - INFO - ✅ AlienVault OTX collector initialized
+2026-03-28 21:21:56,607 - __main__ - INFO - ✅ Example collector initialized
+2026-03-28 21:21:56,607 - __main__ - INFO - ============================================================
+2026-03-28 21:21:56,607 - __main__ - INFO - 🚀 THREATINTELBOT - COMPLETE EDITION
+2026-03-28 21:21:56,607 - __main__ - INFO - 🔥 Features: VirusTotal | AbuseIPDB | AlienVault OTX | Google Dorking
+2026-03-28 21:21:56,607 - __main__ - INFO - ✅ Active Collectors: 6
+2026-03-28 21:21:56,607 - __main__ - INFO - 📊 Database: sqlite:///threat_intel.db
+2026-03-28 21:21:56,609 - __main__ - INFO - ============================================================
+2026-03-28 21:21:56,609 - __main__ - INFO - Running continuously (Ctrl+C to stop)
+2026-03-28 21:21:56,609 - __main__ - INFO - 
+============================================================
+2026-03-28 21:21:56,610 - __main__ - INFO - 🚀 STARTING THREAT COLLECTION CYCLE
+2026-03-28 21:21:56,610 - __main__ - INFO - ============================================================
+2026-03-28 21:21:56,610 - __main__ - INFO - 📡 Collecting from GoogleDorkingCollector
+2026-03-28 21:21:56,610 - collectors.google_dorking - INFO - 🔍 Starting Google Dorking Collection
+2026-03-28 21:21:56,611 - collectors.google_dorking - INFO -   Searching: Exposed Passwords
+2026-03-28 21:22:05,018 - collectors.google_dorking - WARNING - Rate limited, waiting longer...
+2026-03-28 21:22:39,734 - collectors.google_dorking - INFO -   Searching: Exposed Passwords
+2026-03-28 21:22:47,379 - collectors.google_dorking - WARNING - Rate limited, waiting longer...
+2026-03-28 21:23:22,188 - collectors.google_dorking - INFO -   Searching: Vulnerable Apps
+2026-03-28 21:23:32,250 - collectors.google_dorking - WARNING - Rate limited, waiting longer...
+2026-03-28 21:24:06,006 - collectors.google_dorking - INFO -   Searching: Vulnerable Apps
+2026-03-28 21:24:16,497 - collectors.google_dorking - WARNING - Rate limited, waiting longer...
+2026-03-28 21:24:49,641 - collectors.google_dorking - INFO -   Searching: Exposed Data
+2026-03-28 21:24:59,887 - collectors.google_dorking - WARNING - Rate limited, waiting longer...
+2026-03-28 21:25:33,880 - collectors.google_dorking - INFO -   Searching: Exposed Data
+2026-03-28 21:25:42,078 - collectors.google_dorking - WARNING - Rate limited, waiting longer...
+2026-03-28 21:26:16,787 - collectors.google_dorking - INFO -   Searching: Security Cameras
+2026-03-28 21:26:26,026 - collectors.google_dorking - WARNING - Rate limited, waiting longer...
+2026-03-28 21:26:59,334 - collectors.google_dorking - INFO -   Searching: Security Cameras
+2026-03-28 21:27:08,311 - collectors.google_dorking - WARNING - Rate limited, waiting longer...
+2026-03-28 21:27:41,810 - collectors.google_dorking - INFO - ✅ Collected 0 Google Dorking findings
+2026-03-28 21:27:41,811 - __main__ - INFO -    ○ No indicators found
+2026-03-28 21:27:41,830 - __main__ - INFO - 📡 Collecting from PublicThreatFeedCollector
+2026-03-28 21:27:43,324 - collectors.public_feed - INFO - Collected 20 indicators from public feeds
+2026-03-28 21:27:43,337 - __main__ - INFO -    ✓ Found 20 new indicators
+2026-03-28 21:27:43,347 - __main__ - INFO - 📡 Collecting from VirusTotalCollector
+2026-03-28 21:30:55,211 - collectors.base_collector - ERROR - Request failed: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2026-03-28 21:31:29,085 - collectors.virus_total - INFO - Collected 10 indicators from VirusTotal
+2026-03-28 21:31:29,088 - __main__ - INFO -    ✓ Found 10 new indicators
+2026-03-28 21:31:29,101 - __main__ - INFO - 📡 Collecting from AbuseIPDBCollector
+2026-03-28 21:32:02,914 - collectors.abuse_ipdb - INFO - Collected 2 indicators from AbuseIPDB
+2026-03-28 21:32:02,919 - __main__ - INFO -    ✓ Found 2 new indicators
+2026-03-28 21:32:02,931 - __main__ - INFO - 📡 Collecting from AlienVaultCollector
+2026-03-28 21:32:11,444 - collectors.alien_vault - INFO - Collected 1 indicators from AlienVault OTX
+2026-03-28 21:32:11,448 - __main__ - INFO -    ✓ Found 1 new indicators
+2026-03-28 21:32:11,460 - __main__ - INFO - 📡 Collecting from ExampleCollector
+2026-03-28 21:32:11,460 - collectors.example_collector - INFO - Collecting from ExampleCollector
+2026-03-28 21:32:11,461 - __main__ - INFO -    ✓ Found 2 new indicators
+2026-03-28 21:32:11,762 - __main__ - INFO - 
+✅ Added 35 new indicators to database
+2026-03-28 21:32:11,780 - __main__ - INFO - 
+📊 DATABASE STATISTICS:
+2026-03-28 21:32:11,781 - __main__ - INFO -    Total Indicators: 58
+2026-03-28 21:32:11,781 - __main__ - INFO -    🔴 Critical: 3
+2026-03-28 21:32:11,781 - __main__ - INFO -    🟠 High: 12
+2026-03-28 21:32:11,782 - __main__ - INFO -    🟡 Medium: 35
+2026-03-28 21:32:11,782 - __main__ - INFO -    🟢 Low: 8
+2026-03-28 21:32:11,782 - __main__ - INFO - ============================================================
+
+2026-03-28 21:50:31,060 - __main__ - INFO - ✅ All modules imported successfully
+2026-03-28 21:50:31,096 - database.db_manager - INFO - Database initialized at sqlite:///threat_intel.db
+2026-03-28 21:50:31,096 - __main__ - INFO - ✅ OSINT Framework collector initialized
+2026-03-28 21:50:31,097 - __main__ - INFO - ✅ Google Dorking collector initialized
+2026-03-28 21:50:31,097 - __main__ - INFO - ✅ Public threat feed collector initialized
+2026-03-28 21:50:31,098 - __main__ - INFO - ✅ VirusTotal collector initialized
+2026-03-28 21:50:31,098 - __main__ - INFO - ✅ AbuseIPDB collector initialized
+2026-03-28 21:50:31,098 - __main__ - INFO - ✅ AlienVault OTX collector initialized
+2026-03-28 21:50:31,099 - __main__ - INFO - ✅ Example collector initialized
+2026-03-28 21:50:31,099 - __main__ - INFO - ============================================================
+2026-03-28 21:50:31,100 - __main__ - INFO - 🚀 THREATINTELBOT - COMPLETE SECURITY PLATFORM
+2026-03-28 21:50:31,100 - __main__ - INFO - 🔥 Features: VirusTotal | AbuseIPDB | OTX | Google Dorking | OSINT Framework
+2026-03-28 21:50:31,100 - __main__ - INFO - ✅ Active Collectors: 7
+2026-03-28 21:50:31,101 - __main__ - INFO - 📊 Database: sqlite:///threat_intel.db
+2026-03-28 21:50:31,101 - __main__ - INFO - ============================================================
+2026-03-28 21:50:31,101 - __main__ - INFO - 
+============================================================
+2026-03-28 21:50:31,103 - __main__ - INFO - 🚀 STARTING THREAT COLLECTION CYCLE
+2026-03-28 21:50:31,103 - __main__ - INFO - ============================================================
+2026-03-28 21:50:31,103 - __main__ - INFO - 📡 Collecting from OSINTFrameworkCollector
+2026-03-28 21:50:31,103 - collectors.osint_framework - INFO - 🌐 Starting OSINT Framework Collection
+2026-03-28 21:50:31,104 - collectors.osint_framework - INFO -   🔍 Domain OSINT: example.com
+2026-03-28 21:50:32,761 - collectors.osint_framework - INFO -   🔍 Domain OSINT: github.com
+2026-03-28 21:50:35,494 - collectors.osint_framework - INFO -   🔍 IP OSINT: 8.8.8.8
+2026-03-28 21:50:46,953 - collectors.osint_framework - INFO -   🔍 IP OSINT: 1.1.1.1
+2026-03-28 21:50:57,511 - collectors.osint_framework - INFO - ✅ Collected 18 OSINT Framework indicators
+2026-03-28 21:50:57,512 - __main__ - INFO -    ✓ Found 18 new indicators
+2026-03-28 21:50:57,531 - __main__ - INFO - 📡 Collecting from GoogleDorkingCollector
+2026-03-28 21:50:57,531 - collectors.google_dorking - INFO - 🔍 Starting Google Dorking Collection
+2026-03-28 21:50:57,531 - collectors.google_dorking - INFO -   Searching: Exposed Passwords
+2026-03-28 21:51:05,911 - collectors.google_dorking - WARNING - Rate limited, waiting longer...
+2026-03-28 21:51:40,227 - collectors.google_dorking - INFO -   Searching: Exposed Passwords
+2026-03-28 21:51:47,294 - collectors.google_dorking - WARNING - Rate limited, waiting longer...
+2026-03-28 21:52:22,013 - collectors.google_dorking - INFO -   Searching: Vulnerable Apps
+2026-03-28 21:52:29,451 - collectors.google_dorking - WARNING - Rate limited, waiting longer...
+2026-03-28 21:53:03,531 - collectors.google_dorking - INFO -   Searching: Vulnerable Apps
+2026-03-28 21:53:11,603 - collectors.google_dorking - WARNING - Rate limited, waiting longer...
+2026-03-28 21:53:44,644 - collectors.google_dorking - INFO -   Searching: Exposed Data
+2026-03-28 21:53:52,563 - collectors.google_dorking - WARNING - Rate limited, waiting longer...
+2026-03-28 21:54:26,942 - collectors.google_dorking - INFO -   Searching: Exposed Data
+2026-03-28 21:54:34,863 - collectors.google_dorking - WARNING - Rate limited, waiting longer...
+2026-03-28 21:55:09,806 - collectors.google_dorking - INFO -   Searching: Security Cameras
+2026-03-28 21:55:18,224 - collectors.google_dorking - WARNING - Rate limited, waiting longer...
+2026-03-28 21:55:52,160 - collectors.google_dorking - INFO -   Searching: Security Cameras
+2026-03-28 21:56:01,915 - collectors.google_dorking - WARNING - Rate limited, waiting longer...
+2026-03-28 21:56:36,261 - collectors.google_dorking - INFO - ✅ Collected 0 Google Dorking findings
+2026-03-28 21:56:36,262 - __main__ - INFO -    ○ No indicators found
+2026-03-28 21:56:36,272 - __main__ - INFO - 📡 Collecting from PublicThreatFeedCollector
+2026-03-28 21:56:38,327 - collectors.public_feed - INFO - Collected 20 indicators from public feeds
+2026-03-28 21:56:38,335 - __main__ - INFO -    ✓ Found 20 new indicators
+2026-03-28 21:56:38,348 - __main__ - INFO - 📡 Collecting from VirusTotalCollector
+2026-03-28 21:59:11,246 - collectors.virus_total - INFO - Collected 11 indicators from VirusTotal
+2026-03-28 21:59:11,250 - __main__ - INFO -    ✓ Found 11 new indicators
+2026-03-28 21:59:11,261 - __main__ - INFO - 📡 Collecting from AbuseIPDBCollector
+2026-03-28 21:59:42,148 - collectors.abuse_ipdb - INFO - Collected 2 indicators from AbuseIPDB
+2026-03-28 21:59:42,151 - __main__ - INFO -    ✓ Found 2 new indicators
+2026-03-28 21:59:42,159 - __main__ - INFO - 📡 Collecting from AlienVaultCollector
+2026-03-28 21:59:50,070 - collectors.alien_vault - INFO - Collected 1 indicators from AlienVault OTX
+2026-03-28 21:59:50,073 - __main__ - INFO -    ✓ Found 1 new indicators
+2026-03-28 21:59:50,084 - __main__ - INFO - 📡 Collecting from ExampleCollector
+2026-03-28 21:59:50,084 - collectors.example_collector - INFO - Collecting from ExampleCollector
+2026-03-28 21:59:50,085 - __main__ - INFO -    ✓ Found 2 new indicators
+2026-03-28 21:59:50,110 - database.db_manager - INFO - Added new indicator: example.com (domain)
+2026-03-28 21:59:50,170 - database.db_manager - INFO - Added new indicator: github.com (domain)
+2026-03-28 21:59:50,222 - database.db_manager - INFO - Added new indicator: 8.8.8.8 (ip)
+2026-03-28 21:59:50,241 - database.db_manager - INFO - Added new indicator: 1.1.1.1 (ip)
+2026-03-28 21:59:50,561 - __main__ - INFO - 
+✅ Added 54 new indicators to database
+2026-03-28 21:59:50,577 - __main__ - INFO - 
+📊 DATABASE STATISTICS:
+2026-03-28 21:59:50,577 - __main__ - INFO -    Total Indicators: 62
+2026-03-28 21:59:50,578 - __main__ - INFO -    🔴 Critical: 3
+2026-03-28 21:59:50,578 - __main__ - INFO -    🟠 High: 12
+2026-03-28 21:59:50,579 - __main__ - INFO -    🟡 Medium: 38
+2026-03-28 21:59:50,579 - __main__ - INFO -    🟢 Low: 9
+2026-03-28 21:59:50,579 - __main__ - INFO - ============================================================
+
+2026-03-28 22:03:32,265 - __main__ - INFO - ✅ All modules imported successfully
+2026-03-28 22:03:32,302 - database.db_manager - INFO - Database initialized at sqlite:///threat_intel.db
+2026-03-28 22:03:32,304 - __main__ - INFO - ✅ OSINT Framework collector initialized
+2026-03-28 22:03:32,304 - __main__ - INFO - ✅ Google Dorking collector initialized
+2026-03-28 22:03:32,304 - __main__ - INFO - ✅ Public threat feed collector initialized
+2026-03-28 22:03:32,304 - __main__ - INFO - ✅ VirusTotal collector initialized
+2026-03-28 22:03:32,305 - __main__ - INFO - ✅ AbuseIPDB collector initialized
+2026-03-28 22:03:32,305 - __main__ - INFO - ✅ AlienVault OTX collector initialized
+2026-03-28 22:03:32,306 - __main__ - INFO - ✅ Example collector initialized
+2026-03-28 22:03:32,306 - __main__ - INFO - ============================================================
+2026-03-28 22:03:32,306 - __main__ - INFO - 🚀 THREATINTELBOT - COMPLETE SECURITY PLATFORM
+2026-03-28 22:03:32,307 - __main__ - INFO - 🔥 Features: VirusTotal | AbuseIPDB | OTX | Google Dorking | OSINT Framework
+2026-03-28 22:03:32,307 - __main__ - INFO - ✅ Active Collectors: 7
+2026-03-28 22:03:32,307 - __main__ - INFO - 📊 Database: sqlite:///threat_intel.db
+2026-03-28 22:03:32,308 - __main__ - INFO - ============================================================
+2026-03-28 22:03:32,308 - __main__ - INFO - 
+============================================================
+2026-03-28 22:03:32,309 - __main__ - INFO - 🚀 STARTING THREAT COLLECTION CYCLE
+2026-03-28 22:03:32,309 - __main__ - INFO - ============================================================
+2026-03-28 22:03:32,309 - __main__ - INFO - 📡 Collecting from OSINTFrameworkCollector
+2026-03-28 22:03:32,311 - collectors.osint_framework - INFO - 🌐 Starting OSINT Framework Collection
+2026-03-28 22:03:32,311 - collectors.osint_framework - INFO -   🔍 Domain OSINT: example.com
+2026-03-28 22:03:33,806 - collectors.osint_framework - INFO -   🔍 Domain OSINT: github.com
+2026-03-28 22:03:35,363 - collectors.osint_framework - INFO -   🔍 IP OSINT: 8.8.8.8
+2026-03-28 22:03:42,106 - collectors.osint_framework - INFO -   🔍 IP OSINT: 1.1.1.1
+2026-03-28 22:03:48,004 - collectors.osint_framework - INFO - ✅ Collected 18 OSINT Framework indicators
+2026-03-28 22:03:48,005 - __main__ - INFO -    ✓ Found 18 new indicators
+2026-03-28 22:03:48,025 - __main__ - INFO - 📡 Collecting from GoogleDorkingCollector
+2026-03-28 22:03:48,026 - collectors.google_dorking - INFO - 🔍 Starting Google Dorking Collection
+2026-03-28 22:03:48,026 - collectors.google_dorking - INFO -   Searching: Exposed Passwords
+2026-03-28 22:03:56,129 - collectors.google_dorking - WARNING - Rate limited, waiting longer...
+2026-03-28 22:04:30,915 - collectors.google_dorking - INFO -   Searching: Exposed Passwords
+2026-03-28 22:04:38,674 - collectors.google_dorking - WARNING - Rate limited, waiting longer...
+2026-03-28 22:05:13,614 - collectors.google_dorking - INFO -   Searching: Vulnerable Apps
+2026-03-28 22:05:21,651 - collectors.google_dorking - WARNING - Rate limited, waiting longer...
+2026-03-28 22:05:56,351 - collectors.google_dorking - INFO -   Searching: Vulnerable Apps
+2026-03-28 22:06:03,825 - collectors.google_dorking - WARNING - Rate limited, waiting longer...
+2026-03-28 22:06:38,162 - collectors.google_dorking - INFO -   Searching: Exposed Data
+2026-03-28 22:06:47,604 - collectors.google_dorking - WARNING - Rate limited, waiting longer...
+2026-03-28 22:07:22,531 - collectors.google_dorking - INFO -   Searching: Exposed Data
+2026-03-28 22:07:30,601 - collectors.google_dorking - WARNING - Rate limited, waiting longer...
+2026-03-28 22:08:05,267 - collectors.google_dorking - INFO -   Searching: Security Cameras
+2026-03-28 22:08:14,112 - collectors.google_dorking - WARNING - Rate limited, waiting longer...
+2026-03-28 22:08:48,603 - collectors.google_dorking - INFO -   Searching: Security Cameras
+2026-03-28 22:08:58,011 - collectors.google_dorking - WARNING - Rate limited, waiting longer...
+2026-03-28 22:09:32,270 - collectors.google_dorking - INFO - ✅ Collected 0 Google Dorking findings
+2026-03-28 22:09:32,270 - __main__ - INFO -    ○ No indicators found
+2026-03-28 22:09:32,284 - __main__ - INFO - 📡 Collecting from PublicThreatFeedCollector
+2026-03-28 22:09:33,939 - collectors.public_feed - INFO - Collected 20 indicators from public feeds
+2026-03-28 22:09:33,951 - __main__ - INFO -    ✓ Found 20 new indicators
+2026-03-28 22:09:33,963 - __main__ - INFO - 📡 Collecting from VirusTotalCollector
+2026-03-28 22:12:06,550 - collectors.virus_total - INFO - Collected 11 indicators from VirusTotal
+2026-03-28 22:12:06,554 - __main__ - INFO -    ✓ Found 11 new indicators
+2026-03-28 22:12:06,565 - __main__ - INFO - 📡 Collecting from AbuseIPDBCollector
+2026-03-28 22:12:45,866 - collectors.abuse_ipdb - INFO - Collected 2 indicators from AbuseIPDB
+2026-03-28 22:12:45,869 - __main__ - INFO -    ✓ Found 2 new indicators
+2026-03-28 22:12:45,880 - __main__ - INFO - 📡 Collecting from AlienVaultCollector
+2026-03-28 22:12:54,053 - collectors.alien_vault - INFO - Collected 1 indicators from AlienVault OTX
+2026-03-28 22:12:54,056 - __main__ - INFO -    ✓ Found 1 new indicators
+2026-03-28 22:12:54,067 - __main__ - INFO - 📡 Collecting from ExampleCollector
+2026-03-28 22:12:54,068 - collectors.example_collector - INFO - Collecting from ExampleCollector
+2026-03-28 22:12:54,068 - __main__ - INFO -    ✓ Found 2 new indicators
+2026-03-28 22:12:54,552 - __main__ - INFO - 
+✅ Added 54 new indicators to database
+2026-03-28 22:12:54,569 - __main__ - INFO - 
+📊 DATABASE STATISTICS:
+2026-03-28 22:12:54,571 - __main__ - INFO -    Total Indicators: 62
+2026-03-28 22:12:54,571 - __main__ - INFO -    🔴 Critical: 3
+2026-03-28 22:12:54,571 - __main__ - INFO -    🟠 High: 12
+2026-03-28 22:12:54,572 - __main__ - INFO -    🟡 Medium: 38
+2026-03-28 22:12:54,572 - __main__ - INFO -    🟢 Low: 9
+2026-03-28 22:12:54,572 - __main__ - INFO - ============================================================
+
+2026-04-02 10:43:39,884 - __main__ - INFO - ✅ All modules imported successfully
+2026-04-02 10:43:40,102 - database.db_manager - INFO - Database initialized at sqlite:///threat_intel.db
+2026-04-02 10:43:40,102 - __main__ - INFO - ✅ OSINT Framework collector initialized
+2026-04-02 10:43:40,102 - __main__ - INFO - ✅ Google Dorking collector initialized
+2026-04-02 10:43:40,102 - __main__ - INFO - ✅ Public threat feed collector initialized
+2026-04-02 10:43:40,104 - __main__ - INFO - ✅ VirusTotal collector initialized
+2026-04-02 10:43:40,104 - __main__ - INFO - ✅ AbuseIPDB collector initialized
+2026-04-02 10:43:40,105 - __main__ - INFO - ✅ AlienVault OTX collector initialized
+2026-04-02 10:43:40,105 - __main__ - INFO - ✅ Example collector initialized
+2026-04-02 10:43:40,105 - __main__ - INFO - ============================================================
+2026-04-02 10:43:40,106 - __main__ - INFO - 🚀 THREATINTELBOT - COMPLETE SECURITY PLATFORM
+2026-04-02 10:43:40,106 - __main__ - INFO - 🔥 Features: VirusTotal | AbuseIPDB | OTX | Google Dorking | OSINT Framework
+2026-04-02 10:43:40,106 - __main__ - INFO - ✅ Active Collectors: 7
+2026-04-02 10:43:40,107 - __main__ - INFO - 📊 Database: sqlite:///threat_intel.db
+2026-04-02 10:43:40,107 - __main__ - INFO - ============================================================
+2026-04-02 10:43:40,107 - __main__ - INFO - Running continuously (Ctrl+C to stop)
+2026-04-02 10:43:40,108 - __main__ - INFO - 
+============================================================
+2026-04-02 10:43:40,108 - __main__ - INFO - 🚀 STARTING THREAT COLLECTION CYCLE
+2026-04-02 10:43:40,108 - __main__ - INFO - ============================================================
+2026-04-02 10:43:40,109 - __main__ - INFO - 📡 Collecting from OSINTFrameworkCollector
+2026-04-02 10:43:40,109 - collectors.osint_framework - INFO - 🌐 Starting OSINT Framework Collection
+2026-04-02 10:43:40,109 - collectors.osint_framework - INFO -   🔍 Domain OSINT: example.com
+2026-04-02 10:43:45,004 - collectors.osint_framework - INFO -   🔍 Domain OSINT: github.com
+2026-04-02 10:43:48,185 - collectors.osint_framework - INFO -   🔍 IP OSINT: 8.8.8.8
+2026-04-02 10:43:59,406 - collectors.osint_framework - INFO -   🔍 IP OSINT: 1.1.1.1
+2026-04-02 10:44:09,850 - collectors.osint_framework - INFO - ✅ Collected 18 OSINT Framework indicators
+2026-04-02 10:44:09,851 - __main__ - INFO -    ✓ Found 18 new indicators
+2026-04-02 10:44:09,868 - __main__ - INFO - 📡 Collecting from GoogleDorkingCollector
+2026-04-02 10:44:09,868 - collectors.google_dorking - INFO - 🔍 Starting Google Dorking Collection
+2026-04-02 10:44:09,869 - collectors.google_dorking - INFO -   Searching: Exposed Passwords
+2026-04-02 10:44:20,638 - collectors.google_dorking - WARNING - Rate limited, waiting longer...
+2026-04-02 10:44:54,903 - collectors.google_dorking - INFO -   Searching: Exposed Passwords
+2026-04-02 10:45:08,818 - collectors.google_dorking - INFO -   Searching: Vulnerable Apps
+2026-04-02 10:45:22,501 - collectors.google_dorking - INFO -   Searching: Vulnerable Apps
+2026-04-02 10:45:35,875 - collectors.google_dorking - INFO -   Searching: Exposed Data
+2026-04-02 10:45:50,140 - collectors.google_dorking - INFO -   Searching: Exposed Data
+2026-04-02 10:46:01,785 - collectors.google_dorking - INFO -   Searching: Security Cameras
+2026-04-02 10:46:15,487 - collectors.google_dorking - INFO -   Searching: Security Cameras
+2026-04-02 10:46:29,897 - collectors.google_dorking - INFO - ✅ Collected 0 Google Dorking findings
+2026-04-02 10:46:29,897 - __main__ - INFO -    ○ No indicators found
+2026-04-02 10:46:29,909 - __main__ - INFO - 📡 Collecting from PublicThreatFeedCollector
+2026-04-02 10:46:32,764 - collectors.public_feed - INFO - Collected 20 indicators from public feeds
+2026-04-02 10:46:32,774 - __main__ - INFO -    ✓ Found 20 new indicators
+2026-04-02 10:46:32,784 - __main__ - INFO - 📡 Collecting from VirusTotalCollector
+2026-04-02 10:49:06,187 - collectors.virus_total - INFO - Collected 11 indicators from VirusTotal
+2026-04-02 10:49:06,191 - __main__ - INFO -    ✓ Found 11 new indicators
+2026-04-02 10:49:06,202 - __main__ - INFO - 📡 Collecting from AbuseIPDBCollector
+2026-04-02 10:49:41,207 - collectors.abuse_ipdb - INFO - Collected 2 indicators from AbuseIPDB
+2026-04-02 10:49:41,210 - __main__ - INFO -    ✓ Found 2 new indicators
+2026-04-02 10:49:41,223 - __main__ - INFO - 📡 Collecting from AlienVaultCollector
+2026-04-02 10:49:54,901 - collectors.alien_vault - INFO - Collected 25 indicators from AlienVault OTX
+2026-04-02 10:49:54,905 - __main__ - INFO -    ✓ Found 25 new indicators
+2026-04-02 10:49:54,915 - __main__ - INFO - 📡 Collecting from ExampleCollector
+2026-04-02 10:49:54,916 - collectors.example_collector - INFO - Collecting from ExampleCollector
+2026-04-02 10:49:54,916 - __main__ - INFO -    ✓ Found 2 new indicators
+2026-04-02 10:49:55,422 - database.db_manager - INFO - Added new indicator: sfrclak.com (domain)
+2026-04-02 10:49:55,444 - database.db_manager - INFO - Added new indicator: 9688hopeeasy.cc (domain)
+2026-04-02 10:49:55,456 - database.db_manager - INFO - Added new indicator: ailyun-oss.com (domain)
+2026-04-02 10:49:55,466 - database.db_manager - INFO - Added new indicator: ailyunoss.com (domain)
+2026-04-02 10:49:55,475 - database.db_manager - INFO - Added new indicator: aqyaqua.com (domain)
+2026-04-02 10:49:55,486 - database.db_manager - INFO - Added new indicator: bdustatic.com (domain)
+2026-04-02 10:49:55,495 - database.db_manager - INFO - Added new indicator: bytedauce.com (domain)
+2026-04-02 10:49:55,505 - database.db_manager - INFO - Added new indicator: clondflare.com (domain)
+2026-04-02 10:49:55,515 - database.db_manager - INFO - Added new indicator: debianhacks.net (domain)
+2026-04-02 10:49:55,524 - database.db_manager - INFO - Added new indicator: fedoraforums.net (domain)
+2026-04-02 10:49:55,532 - database.db_manager - INFO - Added new indicator: firelategg.net (domain)
+2026-04-02 10:49:55,541 - database.db_manager - INFO - Added new indicator: flysky55.me (domain)
+2026-04-02 10:49:55,550 - database.db_manager - INFO - Added new indicator: gadlkd1.com (domain)
+2026-04-02 10:49:55,558 - database.db_manager - INFO - Added new indicator: goyppg06.com (domain)
+2026-04-02 10:49:55,566 - database.db_manager - INFO - Added new indicator: jsdclivr.com (domain)
+2026-04-02 10:49:55,575 - database.db_manager - INFO - Added new indicator: jsdelivr.vip (domain)
+2026-04-02 10:49:55,584 - database.db_manager - INFO - Added new indicator: linuxdistro.net (domain)
+2026-04-02 10:49:55,593 - database.db_manager - INFO - Added new indicator: lucycally.me (domain)
+2026-04-02 10:49:55,602 - database.db_manager - INFO - Added new indicator: maccmsp.la (domain)
+2026-04-02 10:49:55,612 - database.db_manager - INFO - Added new indicator: moxymodiy.cc (domain)
+2026-04-02 10:49:55,620 - database.db_manager - INFO - Added new indicator: realfake909.net (domain)
+2026-04-02 10:49:55,630 - database.db_manager - INFO - Added new indicator: tutupytua.com (domain)
+2026-04-02 10:49:55,639 - database.db_manager - INFO - Added new indicator: ubuntucommands.com (domain)
+2026-04-02 10:49:55,648 - database.db_manager - INFO - Added new indicator: zybbzlast.com (domain)
+2026-04-02 10:49:55,664 - __main__ - INFO - 
+✅ Added 78 new indicators to database
+2026-04-02 10:49:55,680 - __main__ - INFO - 
+📊 DATABASE STATISTICS:
+2026-04-02 10:49:55,681 - __main__ - INFO -    Total Indicators: 87
+2026-04-02 10:49:55,681 - __main__ - INFO -    🔴 Critical: 3
+2026-04-02 10:49:55,681 - __main__ - INFO -    🟠 High: 13
+2026-04-02 10:49:55,681 - __main__ - INFO -    🟡 Medium: 62
+2026-04-02 10:49:55,682 - __main__ - INFO -    🟢 Low: 9
+2026-04-02 10:49:55,682 - __main__ - INFO - ============================================================
+

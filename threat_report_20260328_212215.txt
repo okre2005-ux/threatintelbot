@@ -1,0 +1,84 @@
+================================================================================
+THREATINTELBOT - COMPLETE THREAT INTELLIGENCE REPORT
+================================================================================
+Generated: 2026-03-28 21:22:15
+
+EXECUTIVE SUMMARY
+----------------------------------------
+Total Threats Detected: 58
+🔴 Critical: 3
+🟠 High: 12
+🟡 Medium: 34
+🟢 Low: 9
+
+CRITICAL THREATS (IMMEDIATE ACTION)
+----------------------------------------
+
+🔴 [URL] https://example.com/backup.sql
+   Confidence: 95.0% | Source: google_dorking
+   Detected: 2026-03-28T21:20:24.606879
+
+🔴 [DOMAIN] malicious-site.com
+   Confidence: 92.0% | Source: example
+   Detected: 2026-03-28 15:46:51.733887
+
+🔴 [URL] https://example.com/phpmyadmin/
+   Confidence: 90.0% | Source: google_dorking
+   Detected: 2026-03-28T21:20:24.606879
+
+HIGH SEVERITY THREATS
+----------------------------------------
+
+🟠 [IP] 185.130.5.253
+   Confidence: 85.5% | Source: example
+
+🟠 [URL] url
+   Confidence: 85.0% | Source: urlhaus
+
+🟠 [URL] http://85.239.147.6/files/7048186296/a8cOT32.exe
+   Confidence: 85.0% | Source: urlhaus
+
+🟠 [URL] https://git33.matchexact.in.net/verification.google
+   Confidence: 85.0% | Source: urlhaus
+
+🟠 [URL] http://85.239.147.6/files/7359455182/S5AKPxu.exe
+   Confidence: 85.0% | Source: urlhaus
+
+🟠 [URL] https://patternprint.productter.in.net/verification.google
+   Confidence: 85.0% | Source: urlhaus
+
+🟠 [URL] http://120.28.222.207:55994/i
+   Confidence: 85.0% | Source: urlhaus
+
+🟠 [URL] http://120.28.197.150:60037/bin.sh
+   Confidence: 85.0% | Source: urlhaus
+
+🟠 [URL] https://circuittraile.productter.in.net/verification.google
+   Confidence: 85.0% | Source: urlhaus
+
+🟠 [URL] http://27.37.215.195:36801/i
+   Confidence: 85.0% | Source: urlhaus
+
+GOOGLE DORKING FINDINGS
+----------------------------------------
+
+🔍 https://example.com/backup.sql
+   Severity: CRITICAL | Confidence: 95.0%
+
+🔍 https://example.com/phpmyadmin/
+   Severity: CRITICAL | Confidence: 90.0%
+
+🔍 https://example.com/wp-admin/
+   Severity: HIGH | Confidence: 85.0%
+
+🔍 http://example-cam.com/view/view.shtml
+   Severity: MEDIUM | Confidence: 70.0%
+
+================================================================================
+RECOMMENDATIONS:
+1. IMMEDIATELY investigate and secure critical exposures
+2. Remove publicly accessible database backups
+3. Implement IP whitelisting for admin panels
+4. Add authentication to exposed camera feeds
+5. Block malicious IPs from threat feeds
+================================================================================

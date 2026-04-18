@@ -1,0 +1,11 @@
+﻿# Add this at the top of main.py
+from datetime import datetime, timezone, timedelta
+
+# Define IST timezone
+IST = timezone(timedelta(hours=5, minutes=30))
+
+def get_ist_time():
+    """Get current time in IST"""
+    return datetime.now(IST)
+
+# Then in the collectors, use get_ist_time() instead of datetime.utcnow()

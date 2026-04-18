@@ -1,0 +1,28 @@
+﻿# Add this to web/app.py (add these imports and routes)
+
+from generate_report import ThreatReportGenerator
+import os
+
+@app.route('/generate-report')
+def generate_report_route():
+    """Generate PDF report on demand"""
+    try:
+        generator = ThreatReportGenerator('threat_intel.db')
+        filename = generator.generate_report()
+        
+        # Move file to static directory for download
+        import shutil
+        static_dir = os.path.join(os.path.dirname(__file__), 'static')
+        if not os.path.exists(static_dir):
+            os.makedirs(static_dir)
+        
+        dest_file = os.path.join(static_dir, os.path.basename(filename))
+        shutil.copy(filename, dest_file)
+        
+        return jsonify({
+            'success': True,
+            'filename': os.path.basename(filename),
+            'download_url': f'/static/{os.path.basename(filename)}'
+        })
+    except Exception as e:
+        return jsonify({'success': False, 'error': str(e)})

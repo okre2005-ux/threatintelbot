@@ -1,0 +1,18 @@
+﻿sources:
+  virustotal:
+    enabled: true
+    endpoint: "https://www.virustotal.com/api/v3"
+    indicators: ["ip", "domain", "url", "hash"]
+    rate_limit: 4  # requests per minute
+    
+  abuseipdb:
+    enabled: true
+    endpoint: "https://api.abuseipdb.com/api/v2"
+    indicators: ["ip"]
+    rate_limit: 60
+    
+  alienvault:
+    enabled: true
+    endpoint: "https://otx.alienvault.com/api/v1"
+    indicators: ["ip", "domain", "url", "hash", "cve"]
+    rate_limit: 20

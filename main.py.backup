@@ -1,0 +1,192 @@
+﻿#!/usr/bin/env python3
+"""
+ThreatIntelBot - Automated OSINT Collector
+Main application entry point
+"""
+
+import logging
+import sys
+import time
+import os
+from datetime import datetime
+
+# Add the current directory to path
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+
+# Setup logging
+log_dir = 'logs'
+if not os.path.exists(log_dir):
+    os.makedirs(log_dir)
+
+logging.basicConfig(
+    level=logging.INFO,
+    format='%(asctime)s - %(name)s - %(levelname)s - %(message)s',
+    handlers=[
+        logging.FileHandler(os.path.join(log_dir, 'threatintel.log'), encoding='utf-8'),
+        logging.StreamHandler(sys.stdout)
+    ]
+)
+
+logger = logging.getLogger(__name__)
+
+# Import modules
+try:
+    from config.settings import Config
+    from database.db_manager import DatabaseManager
+    from collectors.example_collector import ExampleCollector
+    logger.info("All modules imported successfully")
+except Exception as e:
+    logger.error(f"Error importing modules: {e}")
+    sys.exit(1)
+
+class ThreatIntelBot:
+    """Main Threat Intelligence Bot"""
+    
+    def __init__(self):
+        """Initialize the bot"""
+        try:
+            self.config = Config()
+            self.db = DatabaseManager(self.config.DATABASE_URL)
+            self.collectors = []
+            
+            # Initialize collectors
+            self.init_collectors()
+            
+            logger.info("ThreatIntelBot initialized successfully")
+            logger.info(f"Database: {self.config.DATABASE_URL}")
+        except Exception as e:
+            logger.error(f"Error initializing bot: {e}")
+            raise
+    
+    def init_collectors(self):
+        """Initialize all collectors"""
+        try:
+            # Add example collector for testing
+            self.collectors.append(ExampleCollector({'enabled': True, 'rate_limit': 10}))
+            logger.info("Example collector initialized")
+        except Exception as e:
+            logger.error(f"Error initializing collectors: {e}")
+    
+    def collect_all(self):
+        """Collect indicators from all sources"""
+        all_indicators = []
+        
+        for collector in self.collectors:
+            if not collector.enabled:
+                continue
+                
+            try:
+                logger.info(f"Starting collection from {collector.__class__.__name__}")
+                
+                indicators = collector.collect()
+                
+                if indicators:
+                    logger.info(f"Collected {len(indicators)} indicators")
+                    all_indicators.extend(indicators)
+                    
+                    # Log collection
+                    self.db.log_collection(
+                        source=collector.__class__.__name__,
+                        indicators_found=len(indicators),
+                        status='success'
+                    )
+                else:
+                    logger.info("No indicators found")
+                    self.db.log_collection(
+                        source=collector.__class__.__name__,
+                        indicators_found=0,
+                        status='success'
+                    )
+                    
+            except Exception as e:
+                logger.error(f"Error collecting from {collector.__class__.__name__}: {e}")
+                self.db.log_collection(
+                    source=collector.__class__.__name__,
+                    indicators_found=0,
+                    status='failed',
+                    error=str(e)
+                )
+        
+        return all_indicators
+    
+    def process_indicators(self, indicators):
+        """Process and store indicators"""
+        added_count = 0
+        
+        for indicator in indicators:
+            try:
+                result = self.db.add_indicator(indicator)
+                if result:
+                    added_count += 1
+                    logger.debug(f"Added indicator: {indicator['value']} ({indicator['type']})")
+            except Exception as e:
+                logger.error(f"Error processing indicator {indicator.get('value')}: {e}")
+        
+        return added_count
+    
+    def run_once(self):
+        """Run one collection cycle"""
+        logger.info("=" * 50)
+        logger.info("Starting collection cycle")
+        
+        try:
+            # Collect indicators
+            indicators = self.collect_all()
+            
+            if indicators:
+                # Process indicators
+                added = self.process_indicators(indicators)
+                logger.info(f"Added {added} new indicators to database")
+            
+            # Show statistics
+            stats = self.db.get_statistics()
+            logger.info(f"Database statistics: {stats}")
+            
+            logger.info("Collection cycle completed")
+        except Exception as e:
+            logger.error(f"Error in collection cycle: {e}")
+        
+        logger.info("=" * 50)
+
+def main():
+    """Main entry point"""
+    print("")
+    print("╔═══════════════════════════════════════════════════════════╗")
+    print("║           ThreatIntelBot - Automated OSINT Collector       ║")
+    print("║                     Version 1.0.0                          ║")
+    print("╚═══════════════════════════════════════════════════════════╝")
+    print("")
+    
+    # Parse command line arguments
+    import argparse
+    parser = argparse.ArgumentParser(description='ThreatIntelBot - OSINT Collector')
+    parser.add_argument('--once', action='store_true', help='Run once and exit')
+    args = parser.parse_args()
+    
+    try:
+        # Create bot instance
+        bot = ThreatIntelBot()
+        
+        # Run based on arguments
+        if args.once:
+            bot.run_once()
+        else:
+            logger.info("Running continuously (press Ctrl+C to stop)")
+            while True:
+                try:
+                    bot.run_once()
+                    logger.info("Waiting 3600 seconds until next collection...")
+                    time.sleep(3600)
+                except KeyboardInterrupt:
+                    logger.info("Received interrupt signal")
+                    break
+                    
+    except KeyboardInterrupt:
+        logger.info("Bot stopped by user")
+        sys.exit(0)
+    except Exception as e:
+        logger.error(f"Fatal error: {e}")
+        sys.exit(1)
+
+if __name__ == '__main__':
+    main()
